@@ -10,7 +10,7 @@ A civic issue management platform that connects **citizens, municipal officers, 
 ![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-FF4B4B)
 
 
-> **Live demo:** `https://civicflow.streamlit.app/` 
+> **Live demo:** https://civicflow.streamlit.app/
 
 ---
 
